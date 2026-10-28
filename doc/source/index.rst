@@ -5,6 +5,8 @@ OpenStack-Ansible Skyline role
 .. toctree::
    :maxdepth: 2
 
+   custom-logos
+
 Default variables
 ~~~~~~~~~~~~~~~~~
 

@@ -26,6 +26,15 @@
       ansible.builtin.set_fact:
         skyline_lib_dir: "{{ _skyline_python_venv_details.stdout | dirname | dirname }}"
 
+- name: Copy custom Skyline logos
+  ansible.builtin.copy:
+    src: "{{ item.src }}"
+    dest: "{{ skyline_lib_static_files }}/{{ item.dest }}"
+    owner: root
+    group: root
+    mode: "0644"
+  loop: "{{ skyline_custom_logos_map }}"
+
 - name: Create gunicorn config
   ansible.builtin.template:
     src: "gunicorn.py.j2"

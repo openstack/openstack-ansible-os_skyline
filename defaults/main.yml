@@ -70,6 +70,8 @@ skyline_venv_tag: "{{ venv_tag | default('untagged') }}"
 skyline_bin: "/openstack/venvs/skyline-{{ skyline_venv_tag }}/bin"
 skyline_lib_static_files: "{{ skyline_lib_dir }}/skyline_console/static"
 
+skyline_custom_logos_map: []
+
 ## Database info
 skyline_db_setup_host: "{{ openstack_db_setup_host | default('localhost') }}"
 skyline_db_setup_python_interpreter: >-
